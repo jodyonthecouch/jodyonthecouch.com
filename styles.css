@@ -380,3 +380,37 @@ h2 {
     scroll-behavior: auto;
   }
 }
+
+.promo {
+  background: var(--pink);
+  color: var(--ink);
+  text-align: center;
+  border-bottom: 4px solid var(--ink);
+}
+
+.promo a {
+  display: block;
+  padding: 1rem 1.25rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.promo strong {
+  display: block;
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.promo span {
+  display: block;
+  margin-top: 0.25rem;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.promo a:focus-visible {
+  outline-color: var(--ink);
+  outline-offset: -6px;
+}
