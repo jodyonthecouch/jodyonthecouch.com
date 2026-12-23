@@ -219,6 +219,12 @@ h2 {
   line-height: 1.1;
 }
 
+.cover-link {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+}
+
 .cover {
   display: block;
   width: min(100%, 18.5rem);
