@@ -1,0 +1,204 @@
+/* Tales from the Couch: book-one look (Guide for the End of the World)
+   Local mockup only. Fonts are bundled in ./fonts so it renders the same offline. */
+
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 900;font-display:block;src:url("fonts/PlayfairDisplay.ttf") format("truetype")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 900;font-display:block;src:url("fonts/PlayfairDisplay-Italic.ttf") format("truetype")}
+@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:block;src:url("fonts/Lora.ttf") format("truetype")}
+@font-face{font-family:"Lora";font-style:italic;font-weight:400 700;font-display:block;src:url("fonts/Lora-Italic.ttf") format("truetype")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:block;src:url("fonts/Poppins-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:700;font-display:block;src:url("fonts/Poppins-Bold.ttf") format("truetype")}
+
+:root{
+  --brand:#F4106C;      /* brand hot pink, same as jodyonthecouch.com */
+  --pink:#ff1f8e;       /* book-one chapter title pink */
+  --deep:#c8106e;       /* book-one kicker / deep pink */
+  --ink:#1a1a1f;
+  --grey:#6b6470;
+  --blush:#ffe6f1;
+  --rule:#f7b6d2;
+  --cream:#fdf6ec;      /* warm cream page */
+  --paper:#fffdf9;      /* the "page" itself */
+  --serif:"Lora",Georgia,"Times New Roman",serif;
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Poppins","Atkinson Hyperlegible",Verdana,sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--cream);
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:19px;
+  line-height:1.78;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+a{color:var(--deep)}
+a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+
+/* ---------- quiet top bar, echoes the site's black header ---------- */
+.topbar{background:#000;color:#fff}
+.topbar-inner{
+  max-width:1100px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 1.5rem;
+  font-family:var(--sans);font-weight:600;font-size:.95rem;
+}
+.topbar a{color:#fff;text-decoration:none}
+.topbar .home{display:inline-flex;align-items:center;gap:.55rem}
+.topbar .home img{width:34px;height:34px;border-radius:50%;display:block}
+.topbar .series{color:#fff;text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:2px;text-underline-offset:.3rem}
+.topbar .series[aria-current]{pointer-events:none}
+
+/* ---------- the page (book chapter sheet) ---------- */
+main{padding:2.6rem 1.25rem 3.2rem}
+.page{
+  max-width:760px;margin:0 auto;
+  background:var(--paper);
+  border:1px solid #f3e3d6;
+  border-radius:6px;
+  box-shadow:0 1px 2px rgba(80,40,40,.04),0 14px 40px -22px rgba(120,60,80,.22);
+  padding:3.4rem 3rem 3rem;
+}
+.chapter{max-width:660px;margin:0 auto}
+
+.eyebrow{
+  margin:0 0 .9rem;
+  font-family:var(--sans);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--deep);
+  display:flex;flex-wrap:wrap;gap:.35rem .7rem;align-items:center;
+}
+.eyebrow .dot{color:var(--rule)}
+
+h1{
+  margin:0 0 1.6rem;
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(2.25rem,5.2vw,3.15rem);
+  line-height:1.08;
+  color:var(--brand);
+  letter-spacing:-.005em;
+}
+
+h2{
+  margin:0 0 .9rem;
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(1.55rem,3.4vw,1.95rem);
+  line-height:1.2;
+  color:var(--brand);
+}
+
+p{margin:0 0 1.15em}
+em{font-style:italic}
+
+/* first paragraph, a touch larger, like a chapter opening */
+.opening > p:first-of-type{font-size:1.08em}
+
+/* ---------- dainty pink divider between sections ---------- */
+.divider{
+  display:flex;align-items:center;justify-content:center;gap:.9rem;
+  margin:2.6rem auto 2.4rem;
+  max-width:22rem;
+}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(247,182,210,0),var(--rule))}
+.divider::after{background:linear-gradient(to left,rgba(247,182,210,0),var(--rule))}
+.divider span{color:var(--brand);font-size:.8rem;line-height:1}
+
+section h2{text-align:left}
+
+/* ---------- soft pink diary / pull-quote box ---------- */
+.quote{
+  background:var(--blush);
+  border-left:4px solid var(--brand);
+  border-radius:0 8px 8px 0;
+  margin:2rem 0 .4rem;
+  padding:1.15rem 1.5rem 1.2rem 1.5rem;
+}
+.quote p{
+  margin:0;
+  font-family:var(--display);font-style:italic;font-weight:600;
+  font-size:clamp(1.3rem,3vw,1.6rem);line-height:1.35;
+  color:var(--deep);
+}
+
+/* ---------- sign-off ---------- */
+.signoff{margin:2.6rem 0 0;text-align:center}
+.signoff img{display:block;width:132px;height:auto;margin:0 auto .35rem}
+.signoff .name{
+  margin:0;
+  font-family:var(--display);font-weight:700;font-size:1.35rem;
+  color:var(--brand);
+}
+
+/* ---------- quiet footer ---------- */
+.quiet-footer{
+  border-top:1px solid #efdccb;
+  background:var(--cream);
+  padding:1.6rem 1.25rem 2rem;
+  text-align:center;
+  font-family:var(--serif);font-size:.95rem;color:var(--grey);
+}
+.quiet-footer p{margin:.2rem 0}
+.quiet-footer a{color:var(--deep);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1.5px;text-underline-offset:.22rem}
+.quiet-footer .copy{font-size:.85rem;margin-top:.6rem}
+
+/* keep hyphenated words like "trauma-dumping" together */
+.chapter p,.chapter h1,.chapter h2{hyphens:manual}
+
+@media (max-width:640px){
+  body{font-size:17.5px;line-height:1.74}
+  .topbar-inner{padding:.6rem 1rem;font-size:.84rem;gap:.6rem}
+  .topbar a{white-space:nowrap}
+  .topbar .home{gap:.4rem}
+  .topbar .home img{width:30px;height:30px}
+  main{padding:1.1rem .7rem 2rem}
+  .page{padding:2rem 1.25rem 2.2rem;border-radius:5px}
+  h1{margin-bottom:1.3rem}
+  .divider{margin:2.1rem auto 1.9rem}
+  .quote{padding:1rem 1.1rem 1.05rem 1.1rem}
+  .signoff img{width:118px}
+}
+
+/* ---------- Tales index ---------- */
+.intro{
+  margin:0;
+  font-style:italic;
+  font-size:1.15em;
+  color:var(--deep);
+}
+.post-card{
+  display:block;
+  margin:0 0 .4rem;
+  padding:1.25rem 1.4rem 1.3rem;
+  background:var(--blush);
+  border-left:4px solid #F4106C;
+  border-radius:0 8px 8px 0;
+  text-decoration:none;
+  color:var(--ink);
+}
+.post-card:hover .card-title,.post-card:focus-visible .card-title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+.card-date{
+  display:block;
+  font-family:var(--sans);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--deep);
+  margin-bottom:.35rem;
+}
+.card-title{
+  display:block;
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(1.45rem,3.6vw,1.85rem);line-height:1.2;
+  color:#F4106C;
+}
+.card-more{
+  display:block;
+  margin-top:.55rem;
+  font-family:var(--serif);font-style:italic;
+  color:var(--deep);
+}
+.index-signoff{margin:2.6rem 0 0;text-align:center}
+.index-signoff img{display:block;width:118px;height:auto;margin:0 auto}
+
+@media (max-width:640px){
+  .post-card{padding:1.05rem 1.1rem 1.1rem}
+  .index-signoff img{width:106px}
+}
