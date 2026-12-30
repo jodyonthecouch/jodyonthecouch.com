@@ -1,12 +1,12 @@
 /* Tales from the Couch: book-one look (Guide for the End of the World)
    Local mockup only. Fonts are bundled in ./fonts so it renders the same offline. */
 
-@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 900;font-display:block;src:url("fonts/PlayfairDisplay.ttf") format("truetype")}
-@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 900;font-display:block;src:url("fonts/PlayfairDisplay-Italic.ttf") format("truetype")}
-@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:block;src:url("fonts/Lora.ttf") format("truetype")}
-@font-face{font-family:"Lora";font-style:italic;font-weight:400 700;font-display:block;src:url("fonts/Lora-Italic.ttf") format("truetype")}
-@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:block;src:url("fonts/Poppins-SemiBold.ttf") format("truetype")}
-@font-face{font-family:"Poppins";font-style:normal;font-weight:700;font-display:block;src:url("fonts/Poppins-Bold.ttf") format("truetype")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 900;font-display:block;src:url("/tales/fonts/PlayfairDisplay.ttf") format("truetype")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 900;font-display:block;src:url("/tales/fonts/PlayfairDisplay-Italic.ttf") format("truetype")}
+@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:block;src:url("/tales/fonts/Lora.ttf") format("truetype")}
+@font-face{font-family:"Lora";font-style:italic;font-weight:400 700;font-display:block;src:url("/tales/fonts/Lora-Italic.ttf") format("truetype")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:block;src:url("/tales/fonts/Poppins-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:700;font-display:block;src:url("/tales/fonts/Poppins-Bold.ttf") format("truetype")}
 
 :root{
   --brand:#F4106C;      /* brand hot pink, same as jodyonthecouch.com */

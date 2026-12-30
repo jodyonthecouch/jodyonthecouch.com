@@ -1,0 +1,225 @@
+
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 900;font-display:block;src:url("/tales/fonts/PlayfairDisplay.ttf") format("truetype")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:block;src:url("/tales/fonts/Poppins-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:700;font-display:block;src:url("/tales/fonts/Poppins-Bold.ttf") format("truetype")}
+
+header.couch-nav{
+  display:block;
+  background:#000;
+  border-bottom:4px solid #F4106C;
+  margin:0;padding:0;
+  width:100%;
+}
+header.couch-nav *,header.couch-nav *::before,header.couch-nav *::after{box-sizing:border-box}
+.couch-nav-inner{
+  max-width:1180px;margin:0 auto;
+  padding:14px 28px;
+  display:flex;align-items:center;gap:16px;
+}
+header.couch-nav a{text-decoration:none}
+header.couch-nav .couch-nav-logo{
+  display:flex;align-items:center;justify-content:center;
+  flex:0 0 auto;width:54px;height:54px;
+  border-radius:50%;
+}
+header.couch-nav .couch-nav-logo img{
+  display:block;width:54px;height:54px;max-width:none;
+  margin:0;border-radius:50%;object-fit:cover;
+}
+header.couch-nav .couch-nav-title{
+  display:inline-block;
+  color:#fdf6ec;
+  font-family:"Playfair Display",Georgia,"Times New Roman",serif;
+  font-size:34px;font-weight:700;line-height:1.15;
+  letter-spacing:0;white-space:nowrap;
+  padding:0 0 4px;
+  border-bottom:2px solid #F4106C;
+}
+.couch-nav-buttons{
+  display:flex;align-items:center;justify-content:flex-end;
+  gap:12px;margin-left:auto;flex:0 0 auto;
+}
+header.couch-nav .couch-nav-buttons a{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;
+  padding:8px 20px;
+  border:2px solid #fdf6ec;
+  border-radius:999px;
+  background:#000;color:#fdf6ec;
+  font-family:"Poppins","Atkinson Hyperlegible",Verdana,sans-serif;
+  font-size:15px;font-weight:600;line-height:1.2;
+  white-space:nowrap;
+}
+header.couch-nav .couch-nav-buttons a.couch-nav-primary{
+  background:#F4106C;border-color:#F4106C;color:#000;
+}
+header.couch-nav a:focus-visible{outline:3px solid #fdf6ec;outline-offset:3px}
+header.couch-nav .couch-nav-buttons a:hover{text-decoration:underline;text-underline-offset:3px}
+header.couch-nav .couch-nav-buttons a[aria-current="page"]{
+  text-decoration:underline;
+  text-decoration-thickness:2px;
+  text-underline-offset:4px;
+}
+
+.couch-book{
+  display:grid;
+  grid-template-columns:112px minmax(0,1fr);
+  align-items:center;gap:24px;
+  max-width:760px;
+  margin:28px auto 0;
+  padding:22px 26px;
+  background:#000;
+  border:3px solid #F4106C;
+  border-radius:8px;
+  color:#fdf6ec;
+  box-sizing:border-box;
+}
+.couch-book *,.couch-book *::before,.couch-book *::after{box-sizing:border-box}
+.couch-book > a{display:block;line-height:0}
+.couch-book img{display:block;width:112px;max-width:100%;height:auto;margin:0;border:1px solid #fdf6ec}
+.couch-book .couch-book-label{
+  margin:0 0 7px;
+  font-family:"Poppins",Verdana,sans-serif;
+  font-size:12px;font-weight:700;line-height:1.4;
+  letter-spacing:.12em;text-transform:uppercase;color:#fdf6ec;
+}
+.couch-book h2{
+  margin:0 0 9px;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:25px;font-weight:700;line-height:1.2;
+  color:#fdf6ec;letter-spacing:0;text-align:left;
+}
+.couch-book .couch-book-tagline{
+  margin:0 0 16px;
+  font-family:"Lora",Georgia,serif;
+  font-size:17px;font-style:italic;line-height:1.45;color:#fdf6ec;
+}
+.couch-book-actions{display:flex;flex-wrap:wrap;gap:10px}
+.couch-book .couch-book-actions a{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:42px;padding:8px 16px;
+  border:2px solid #F4106C;border-radius:6px;
+  background:#F4106C;color:#000;
+  font-family:"Poppins",Verdana,sans-serif;
+  font-size:13px;font-weight:700;line-height:1.3;
+  text-decoration:none;white-space:nowrap;
+}
+.couch-book .couch-book-actions a.couch-book-paper{
+  background:#000;color:#fdf6ec;border-color:#fdf6ec;
+}
+.couch-book a:hover{text-decoration:underline;text-underline-offset:3px}
+.couch-book a:focus-visible{outline:3px solid #fdf6ec;outline-offset:3px}
+
+.archive .post-card{margin-bottom:20px}
+.archive .post-card:last-of-type{margin-bottom:0}
+.archive .card-excerpt{
+  display:block;margin-top:10px;
+  font-family:"Lora",Georgia,serif;
+  font-size:17px;line-height:1.6;color:#1a1a1f;
+}
+.archive .page{max-width:820px}
+.archive .chapter{max-width:none}
+body.about-page .hero{padding-top:2rem}
+
+@media (max-width:850px){
+  .couch-nav-inner{padding:12px 20px;gap:12px}
+  header.couch-nav .couch-nav-title{font-size:28px}
+  header.couch-nav .couch-nav-buttons a{padding:7px 15px;font-size:14px}
+}
+@media (max-width:700px){
+  .couch-nav-inner{
+    display:grid;
+    grid-template-columns:44px minmax(0,1fr);
+    align-items:center;
+    gap:10px 12px;
+    padding:12px 16px 12px;
+  }
+  header.couch-nav .couch-nav-logo,
+  header.couch-nav .couch-nav-logo img{width:44px;height:44px}
+  header.couch-nav .couch-nav-title{
+    justify-self:start;
+    font-size:25px;padding-bottom:2px;
+  }
+  .couch-nav-buttons{
+    grid-column:1 / -1;
+    width:100%;gap:14px;
+    margin:0;
+  }
+  header.couch-nav .couch-nav-buttons a{
+    min-height:38px;padding:6px 18px;font-size:14px;
+  }
+  .couch-book{
+    grid-template-columns:88px minmax(0,1fr);
+    gap:16px;padding:18px 16px;
+    align-items:start;
+    margin:12px 10px 0;
+  }
+  .couch-book img{width:88px}
+  .couch-book h2{font-size:19px;line-height:1.25}
+  .couch-book .couch-book-label{font-size:11px;margin-bottom:6px}
+  .couch-book .couch-book-content{display:contents}
+  .couch-book h2{align-self:center}
+  .couch-book .couch-book-label{display:none}
+  .couch-book .couch-book-tagline,
+  .couch-book .couch-book-actions{grid-column:1 / -1}
+  .couch-book .couch-book-tagline{margin:0;font-size:16px}
+  .couch-book-actions{flex-wrap:nowrap}
+  .couch-book .couch-book-actions a{flex:1;padding:8px 6px;font-size:12px}
+}
+@media (max-width:350px){
+  .couch-nav-inner{padding:10px 12px;grid-template-columns:38px minmax(0,1fr);gap:9px 10px}
+  header.couch-nav .couch-nav-logo,
+  header.couch-nav .couch-nav-logo img{width:38px;height:38px}
+  header.couch-nav .couch-nav-title{font-size:21px}
+}
+
+.couch-book .book-line{display:block}
+.couch-book .tagline-line{display:inline-block}
+body.about-page .hero .tagline{max-width:none;text-wrap:balance}
+body.about-page .hero .tagline .tagline-line{display:inline-block}
+@media (max-width:640px){
+  article.page .eyebrow{font-size:.7rem;letter-spacing:.045em;gap:.3rem .4rem}
+  article.page h1{text-wrap:balance}
+  .archive .intro{text-wrap:balance}
+}
+@media (max-width:700px){
+  .couch-book{grid-template-columns:84px minmax(0,1fr);gap:12px;padding:16px 12px}
+  .couch-book img{width:84px}
+  .couch-book h2{font-size:20px;line-height:1.22;margin:0}
+  .couch-book .couch-book-tagline{text-align:center;margin-top:4px}
+  .couch-book .tagline-line{display:block}
+}
+@media (max-width:350px){
+  article.page .eyebrow{font-size:.62rem;letter-spacing:.02em}
+  .couch-book h2{font-size:17px}
+}
+@media (max-width:700px){
+  .couch-book .book-line{display:inline}
+  .couch-book h2{font-size:19px;line-height:1.25}
+}
+@media (max-width:640px){
+  article.page h1{font-size:30px;line-height:1.15;text-wrap:wrap}
+}
+@media (max-width:700px){
+  .couch-book{grid-template-columns:96px minmax(0,1fr);gap:10px 18px;padding:18px 16px;align-items:center}
+  .couch-book > a{grid-column:1;grid-row:2 / span 2;align-self:center}
+  .couch-book img{width:96px}
+  .couch-book h2{grid-column:1 / -1;grid-row:1;text-align:center;font-size:21px;line-height:1.25;margin:0 0 6px}
+  .couch-book .book-line{display:block}
+  .couch-book .couch-book-tagline{grid-column:2;grid-row:2;align-self:end;text-align:left;margin:0}
+  .couch-book .couch-book-actions{grid-column:2;grid-row:3;align-self:start;flex-direction:column}
+}
+@media (max-width:350px){
+  .couch-book h2{font-size:17px}
+}
+@media (max-width:700px){
+  .couch-book{row-gap:0}
+  .couch-book h2{margin-bottom:8px}
+  .couch-book .couch-book-tagline{grid-column:1 / -1;grid-row:2;text-align:center;margin:0 0 16px}
+  .couch-book .tagline-line{display:inline}
+  .couch-book > a{grid-column:1;grid-row:3}
+  .couch-book .couch-book-actions{grid-column:2;grid-row:3;align-self:center}
+}
+@media (max-width:700px){
+  .couch-book .couch-book-tagline .tagline-line{display:block}
+}

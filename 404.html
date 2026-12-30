@@ -15,17 +15,24 @@
   <title>Page not found | Jody On The Couch</title>
   <meta name="description" content="This page is not on the couch. Head back home.">
   <meta name="robots" content="noindex">
-  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/redesign.css">
 </head>
 <body>
-  <header class="top">
-    <div class="bar">
-      <a class="brand" href="index.html">
-        <img src="images/icon.png" width="174" height="174" alt="">
-        <span class="visually-hidden">Jody On The Couch, home</span>
+  <header class="couch-nav">
+    <div class="couch-nav-inner">
+      <a class="couch-nav-logo" href="/about/" aria-label="Jody On The Couch, About">
+        <img src="/images/icon.png" width="174" height="174" alt="">
       </a>
+      <a class="couch-nav-title" href="/">Tales from the Couch</a>
+      <nav class="couch-nav-buttons" aria-label="Main navigation">
+        <a href="/about/">About</a>
+        <a class="couch-nav-primary" href="/tales/">Other Tales</a>
+      </nav>
     </div>
+  </header>
+  <div class="top">
     <section class="hero" aria-labelledby="missing-title">
       <div class="hero-inner">
         <h1 id="missing-title">This page wandered off.</h1>
@@ -35,11 +42,11 @@
         <p class="tagline">The couch is still right here.</p>
       </div>
     </section>
-  </header>
+  </div>
   <main>
     <section>
       <div class="wrap">
-        <p><a class="button" href="index.html">Back to the couch</a></p>
+        <p><a class="button" href="/index.html">Back to the couch</a></p>
       </div>
     </section>
   </main>

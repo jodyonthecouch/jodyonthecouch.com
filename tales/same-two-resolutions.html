@@ -18,7 +18,7 @@
   <link rel="canonical" href="https://jodyonthecouch.com/tales/same-two-resolutions.html">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="tales.css">
+  <link rel="stylesheet" href="/tales/tales.css">
   <style>
     /* Mockup-only additions: diary-box lists and a quiet sources footnote */
     .diary-list{
@@ -50,12 +50,19 @@
       .diary-list{padding:.85rem 1rem .85rem 2.4rem}
     }
   </style>
+  <link rel="stylesheet" href="/redesign.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="home" href="/tales/"><img src="images/avatar.png" width="34" height="34" alt=""><span>&#8592; jodyonthecouch.com</span></a>
-      <a class="series" href="/tales/">Tales from the Couch</a>
+  <header class="couch-nav">
+    <div class="couch-nav-inner">
+      <a class="couch-nav-logo" href="/about/" aria-label="Jody On The Couch, About">
+        <img src="/images/icon.png" width="174" height="174" alt="">
+      </a>
+      <a class="couch-nav-title" href="/">Tales from the Couch</a>
+      <nav class="couch-nav-buttons" aria-label="Main navigation">
+        <a href="/about/">About</a>
+        <a class="couch-nav-primary" href="/tales/">Other Tales</a>
+      </nav>
     </div>
   </header>
 
@@ -124,7 +131,7 @@
       <p>We'll see if this is finally the year. And we'll see what else I can get done with a little help from my bots.</p>
       <p>So tell me, what are YOU moving toward in 2027?</p>
       <div class="signoff">
-        <img src="images/couch-avatar.png" width="156" height="208" alt="Jody On The Couch avatar, waving from her pink couch">
+        <img src="/tales/images/couch-avatar.png" width="156" height="208" alt="Jody On The Couch avatar, waving from her pink couch">
         <p class="name">Jody On The Couch</p>
       </div>
     </section>
@@ -137,6 +144,20 @@
     </aside>
       </div>
     </article>
+    <aside class="couch-book" aria-label="Jody's book">
+      <a href="https://www.amazon.com/dp/B0HTKN3MVB">
+        <img src="/images/cover.jpg" width="1252" height="2000" alt="Book cover for Guide for the End of the World, by Jody On The Couch">
+      </a>
+      <div class="couch-book-content">
+        <p class="couch-book-label">My book</p>
+        <h2><span class="book-line">Guide for the End of the World:</span> <span class="book-line">Pink Pills For The Curious</span></h2>
+        <p class="couch-book-tagline"><span class="tagline-line">Pull up a spot on the couch.</span> <span class="tagline-line">I saved you a seat.</span></p>
+        <div class="couch-book-actions">
+          <a href="https://www.amazon.com/dp/B0HTKN3MVB">Amazon Kindle</a>
+          <a class="couch-book-paper" href="https://www.amazon.com/dp/B0HTZGSX3Q">Amazon Paperback</a>
+        </div>
+      </div>
+    </aside>
   </main>
 
   <footer class="quiet-footer">
